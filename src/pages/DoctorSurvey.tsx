@@ -245,7 +245,7 @@ export default function DoctorSurvey() {
           onSubmit={handleSubmit}
           className="rounded-2xl border border-[#D5E2E2] bg-white p-5 sm:p-8 shadow-xs space-y-7"
         >
-          <input aria-hidden="true" tabIndex={-1} autoComplete="off" name="website" value={honeypot} onChange={(event) => setHoneypot(event.target.value)} className="absolute -left-[10000px] top-auto h-px w-px overflow-hidden" />
+          <input aria-hidden="true" tabIndex={-1} autoComplete="off" name="website" value={honeypot} onChange={(event) => setHoneypot(event.target.value)} className="sr-only" />
           {/* Progress Indicator */}
           <div>
             <div className="flex items-center justify-between text-xs font-semibold text-[#48636B] mb-2">

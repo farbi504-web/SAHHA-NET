@@ -176,7 +176,7 @@ export default function PilotRegistration() {
           onSubmit={handleSubmit}
           className="rounded-2xl border border-[#D5E2E2] bg-white p-6 sm:p-8 shadow-xs space-y-5"
         >
-          <input aria-hidden="true" tabIndex={-1} autoComplete="off" name="website" value={honeypot} onChange={(event) => setHoneypot(event.target.value)} className="absolute -left-[10000px] top-auto h-px w-px overflow-hidden" />
+          <input aria-hidden="true" tabIndex={-1} autoComplete="off" name="website" value={honeypot} onChange={(event) => setHoneypot(event.target.value)} className="sr-only" />
           {submitError && (
             <div className="flex items-start gap-2.5 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-800">
               <AlertCircle className="w-5 h-5 shrink-0 mt-0.5" />

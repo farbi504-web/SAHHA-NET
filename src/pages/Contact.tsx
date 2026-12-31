@@ -236,7 +236,7 @@ export default function Contact() {
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-5">
-                  <input aria-hidden="true" tabIndex={-1} autoComplete="off" name="website" value={honeypot} onChange={(event) => setHoneypot(event.target.value)} className="absolute -left-[10000px] top-auto h-px w-px overflow-hidden" />
+                  <input aria-hidden="true" tabIndex={-1} autoComplete="off" name="website" value={honeypot} onChange={(event) => setHoneypot(event.target.value)} className="sr-only" />
                   <div className="flex items-center justify-between border-b border-[#EAF2F2] pb-4">
                     <h2 className="text-lg font-semibold text-[#102F38]">
                       {channels.find((c) => c.key === inquiryType)?.title}
